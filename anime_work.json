@@ -1,0 +1,107 @@
+[
+  {
+    "question": "Động vật nào là loài lớn nhất từng tồn tại trên Trái Đất?",
+    "options": [
+      "Voi châu Phi",
+      "Khủng long bạo chúa",
+      "Cá voi xanh",
+      "Cá mập trắng"
+    ],
+    "answer": "Cá voi xanh"
+  },
+  {
+    "question": "Loài động vật nào được mệnh danh là 'chúa tể sơn lâm'?",
+    "options": ["Hổ", "Sư tử", "Báo hoa mai", "Gấu nâu"],
+    "answer": "Hổ"
+  },
+  {
+    "question": "Động vật nào có khả năng thay đổi màu sắc để ngụy trang?",
+    "options": ["Bạch tuộc", "Tắc kè hoa", "Ếch cây", "Cá nóc"],
+    "answer": "Tắc kè hoa"
+  },
+  {
+    "question": "Loài chim nào không thể bay?",
+    "options": ["Đà điểu", "Vịt trời", "Chim én", "Đại bàng"],
+    "answer": "Đà điểu"
+  },
+  {
+    "question": "Động vật nào được xem là thông minh nhất trong các loài không phải linh trưởng?",
+    "options": ["Cá heo", "Chó", "Voi", "Quạ"],
+    "answer": "Cá heo"
+  },
+  {
+    "question": "Loài động vật nào ngủ đông?",
+    "options": ["Gấu", "Hươu", "Ngựa", "Bò"],
+    "answer": "Gấu"
+  },
+  {
+    "question": "Loài côn trùng nào có thể mang vật nặng gấp nhiều lần trọng lượng cơ thể?",
+    "options": ["Kiến", "Ong", "Bướm", "Chuồn chuồn"],
+    "answer": "Kiến"
+  },
+  {
+    "question": "Động vật nào có tim lớn nhất?",
+    "options": ["Voi", "Cá voi xanh", "Hươu cao cổ", "Cá mập"],
+    "answer": "Cá voi xanh"
+  },
+  {
+    "question": "Loài động vật nào có tốc độ chạy nhanh nhất trên cạn?",
+    "options": ["Ngựa", "Báo gê-pa", "Sư tử", "Chó sói"],
+    "answer": "Báo gê-pa"
+  },
+  {
+    "question": "Động vật nào có tuổi thọ cao nhất?",
+    "options": ["Rùa biển", "Cá voi", "Vẹt", "Voi"],
+    "answer": "Rùa biển"
+  },
+  {
+    "question": "Loài động vật nào có khả năng định vị bằng sóng âm (siêu âm)?",
+    "options": ["Dơi", "Cú mèo", "Chim sẻ", "Cá mập"],
+    "answer": "Dơi"
+  },
+  {
+    "question": "Loài động vật nào sống chủ yếu ở sa mạc?",
+    "options": ["Lạc đà", "Tuần lộc", "Hà mã", "Hải cẩu"],
+    "answer": "Lạc đà"
+  },
+  {
+    "question": "Động vật nào có khả năng tái sinh bộ phận cơ thể?",
+    "options": ["Thằn lằn", "Rắn", "Cá sấu", "Chim"],
+    "answer": "Thằn lằn"
+  },
+  {
+    "question": "Loài chim nào có sải cánh lớn nhất?",
+    "options": ["Đại bàng", "Chim hải âu", "Kền kền", "Chim ưng"],
+    "answer": "Chim hải âu"
+  },
+  {
+    "question": "Động vật nào được coi là biểu tượng của sự trung thành?",
+    "options": ["Mèo", "Chó", "Ngựa", "Cừu"],
+    "answer": "Chó"
+  },
+  {
+    "question": "Loài động vật nào có nọc độc mạnh nhất?",
+    "options": ["Rắn hổ mang", "Bọ cạp", "Ếch độc", "Sứa hộp"],
+    "answer": "Sứa hộp"
+  },
+  {
+    "question": "Động vật nào không có xương sống?",
+    "options": ["Cá", "Ếch", "Bạch tuộc", "Rắn"],
+    "answer": "Bạch tuộc"
+  },
+  {
+    "question": "Loài động vật nào có thể sống cả trên cạn và dưới nước?",
+    "options": ["Cá", "Ếch", "Chim", "Rắn"],
+    "answer": "Ếch"
+  },
+  {
+    "question": "Động vật nào có bộ nhớ rất tốt, có thể nhớ đường đi trong nhiều năm?",
+    "options": ["Chó", "Voi", "Mèo", "Khỉ"],
+    "answer": "Voi"
+  },
+  {
+    "question": "Loài động vật nào có thể ngủ đứng?",
+    "options": ["Ngựa", "Chó", "Mèo", "Lợn"],
+    "answer": "Ngựa"
+  }
+]

@@ -1,0 +1,185 @@
+<div class="add-question-container">
+  <div class="question-card">
+    <h2>✨ Tạo Câu Hỏi Mới</h2>
+    <p class="subtitle">Thêm câu hỏi mới vào kho câu hỏi của bạn</p>
+
+    <form method="POST" action="/question/{{id}}/add" id="questionForm">
+      <div class="form-section">
+        <label for="question">Nội dung câu hỏi</label>
+        <input
+          type="text"
+          class="question-input"
+          id="question"
+          placeholder="Nhập câu hỏi của bạn..."
+          name="question"
+          required
+        />
+        <div class="error-message" id="questionError">Vui lòng nhập câu hỏi</div>
+      </div>
+
+      <div class="form-section">
+        <div class="options-label"> Các lựa chọn </div>
+        <p class="options-hint">Chọn đáp án đúng bằng cách click vào radio
+          button</p>
+
+        <div class="option-item" data-option="1">
+          <input type="radio" class="option-radio" name="option" value="option1" id="radio1" required />
+          <label class="option-label" for="radio1">Lựa chọn A</label>
+          <input
+            type="text"
+            class="option-input"
+            id="option1"
+            placeholder="Nhập lựa chọn A..."
+            name="option1"
+            required
+          />
+        </div>
+
+        <div class="option-item" data-option="2">
+          <input
+            type="radio"
+            class="option-radio"
+            name="option"
+            value="option2"
+            id="radio2"
+          />
+          <label class="option-label" for="radio2">Lựa chọn B</label>
+          <input
+            type="text"
+            class="option-input"
+            id="option2"
+            placeholder="Nhập lựa chọn B..."
+            name="option2"
+            required
+          />
+        </div>
+
+        <div class="option-item" data-option="3">
+          <input
+            type="radio"
+            class="option-radio"
+            name="option"
+            value="option3"
+            id="radio3"
+          />
+          <label class="option-label" for="radio3">Lựa chọn C</label>
+          <input
+            type="text"
+            class="option-input"
+            id="option3"
+            placeholder="Nhập lựa chọn C..."
+            name="option3"
+            required
+          />
+        </div>
+
+        <div class="option-item" data-option="4">
+          <input
+            type="radio"
+            class="option-radio"
+            name="option"
+            value="option4"
+            id="radio4"
+          />
+          <label class="option-label" for="radio4">Lựa chọn D</label>
+          <input
+            type="text"
+            class="option-input"
+            id="option4"
+            placeholder="Nhập lựa chọn D..."
+            name="option4"
+            required
+          />
+        </div>
+
+        <div class="error-message" id="answerError">Vui lòng chọn đáp án đúng</div>
+      </div>
+
+      <button type="submit" class="submit-btn" id="submitBtn">
+        <span class="success-icon">🚀</span>
+        Thêm Câu Hỏi
+      </button>
+    </form>
+  </div>
+</div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function() {
+    const form = document.getElementById("questionForm");
+    const submitBtn = document.getElementById("submitBtn");
+    const radioButtons = document.querySelectorAll('.option-radio');
+    const optionItems = document.querySelectorAll('.option-item');
+    
+    // Highlight selected option
+    radioButtons.forEach(radio=> {
+      radio.addEventListener('change', function(e){
+        optionItems.forEach(item=>{
+          item.classList.remove('selected')
+        })
+        if(this.checked){
+          this.closest('.option-item').classList.add('selected');
+        }
+      })
+    })
+
+    // Click on option item to select radio
+    optionItems.forEach(item=>{
+      item.addEventListener('click', function(e){
+        if(e.target.classList.contains('option-input')) return;
+        const radio = this.querySelector('.option-radio');
+        radio.checked = true;
+        radio.dispatchEvent(new Event('change'));
+      })
+    })
+
+    form.addEventListener("submit", function(e) {
+      e.preventDefault();
+      
+      const questionInput = document.getElementById("question");
+      const questionError = document.getElementById("questionError");
+      const answerError = document.getElementById("answerError");
+      
+      // Reset errors
+      questionError.style.display = "none";
+      answerError.style.display = "none";
+      
+      // Validate question
+      if (!questionInput.value.trim()) {
+        questionError.style.display = "block";
+        questionInput.focus();
+        return;
+      }
+      
+      // Validate answer selection
+      const selectedRadio = document.querySelector('input[name="option"]:checked');
+      if (!selectedRadio) {
+        answerError.style.display = "block";
+        return;
+      }
+      
+      const choice = selectedRadio.value;
+      const answer = document.getElementById(choice).value.trim();
+      
+      if (!answer) {
+        answerError.textContent = "Vui lòng điền nội dung cho đáp án đã chọn";
+        answerError.style.display = "block";
+        document.getElementById(choice).focus();
+        return;
+      }
+      
+      // Disable submit button to prevent double submission
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<span style="display: inline-block; animation: rotate 1s linear infinite;">⏳</span> Đang xử lý...';
+      
+      // Create hidden answer input
+      const form_answer = document.createElement("input");
+      form_answer.type = "hidden";
+      form_answer.name = "answer";
+      form_answer.value = answer;
+      form.appendChild(form_answer);
+      
+      // Submit form
+      form.submit();
+    });
+  });
+</script>

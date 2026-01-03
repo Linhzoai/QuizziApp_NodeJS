@@ -1,0 +1,405 @@
+{{! Modern Course Detail Page }}
+<div class="course-detail-container">
+  {{! Navigation Breadcrumb }}
+  <div class="breadcrumb-wrapper">
+    <div class="container">
+      <a href="/courses" class="back-link">
+        <ion-icon name="arrow-back"></ion-icon>
+        <span>Quay lại</span>
+      </a>
+    </div>
+  </div>
+
+  {{! Hero Section with Asymmetric Layout }}
+  <div class="hero-section">
+    <div class="container">
+      <div class="hero-grid">
+        {{! Left: Course Image with Floating Elements }}
+        <div class="hero-image-container">
+          <div class="floating-badge badge-1">
+            <ion-icon name="people"></ion-icon>
+            <span>2,450 học viên</span>
+          </div>
+          <div class="floating-badge badge-2">
+            <ion-icon name="star"></ion-icon>
+            <span>4.8/5.0</span>
+          </div>
+          <div class="course-thumbnail">
+            <img src="{{course.thumb}}" alt="{{course.name}}" />
+            <div class="play-overlay">
+              <div class="play-button">
+                <ion-icon name="play"></ion-icon>
+              </div>
+              <p>Xem giới thiệu</p>
+            </div>
+          </div>
+        </div>
+
+        {{! Right: Course Info }}
+        <div class="hero-content">
+          <div class="difficulty-tag difficulty-{{course.difficulty}}">
+            {{#if (eq course.difficulty "easy")}}
+              <ion-icon name="happy"></ion-icon>
+              <span>Dễ dàng</span>
+            {{else if (eq course.difficulty "medium")}}
+              <ion-icon name="rocket"></ion-icon>
+              <span>Trung bình</span>
+            {{else}}
+              <ion-icon name="flame"></ion-icon>
+              <span>Thử thách</span>
+            {{/if}}
+          </div>
+
+          <h1 class="course-title">{{course.name}}</h1>
+
+          <p class="course-description">{{course.desc}}</p>
+
+          {{! Meta Stats }}
+          <div class="meta-stats">
+            <div class="stat">
+              <div class="stat-icon">
+                <ion-icon name="help-circle"></ion-icon>
+              </div>
+              <div class="stat-text">
+                <strong>{{course.totalQuestions}}</strong>
+                <span>Câu hỏi</span>
+              </div>
+            </div>
+            <div class="stat">
+              <div class="stat-icon">
+                <ion-icon name="time"></ion-icon>
+              </div>
+              <div class="stat-text">
+                <strong>
+                  {{#if (eq course.difficulty "easy")}}20
+                  {{else if (eq course.difficulty "medium")}}35
+                  {{else}}50{{/if}}
+                  phút
+                </strong>
+                <span>Thời lượng</span>
+              </div>
+            </div>
+            <div class="stat">
+              <div class="stat-icon">
+                <ion-icon name="trophy"></ion-icon>
+              </div>
+              <div class="stat-text">
+                <strong>Chứng chỉ</strong>
+                <span>Khi hoàn thành</span>
+              </div>
+            </div>
+          </div>
+
+          {{! Tags }}
+          {{#if course.tags}}
+            <div class="tags-container">
+              {{#each course.tags}}
+                <span class="tag">#{{this}}</span>
+              {{/each}}
+            </div>
+          {{/if}}
+
+          {{! Action Buttons }}
+          <div class="action-buttons">
+            <button id-course = {{course._id}} class="btn-primary btn-start-course">
+              <ion-icon name="play-circle"></ion-icon>
+              <span>Bắt đầu học ngay</span>
+            </button>
+            <button class="btn-secondary btn-bookmark">
+              <ion-icon name="bookmark-outline"></ion-icon>
+            </button>
+            <button class="btn-secondary">
+              <ion-icon name="share-social-outline"></ion-icon>
+            </button>
+          </div>
+          <div class="action-buttons mt-2">
+            <button id-course="{{course._id}}" class="btn-primary btn-list-question">
+              <ion-icon name="list"></ion-icon>
+              <span>Xem danh sách câu hỏi</span>
+            </button>
+          </div>
+          <div class="action-buttons mt-2">
+            <button id-course="{{course.id}}" class="btn-primary btn-add-question">
+              <ion-icon name="add"></ion-icon>
+              <span>Thêm câu hỏi</span>
+            </button>
+            <button id-course="{{course.id}}" class="btn-primary btn-add-list_question">
+              <ion-icon name="add"></ion-icon>
+              <span>Thêm nhiều câu hỏi</span> 
+              <input type="file" id = "fileInput" style="display:none" />
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  {{! Course Benefits Section }}
+  <div class="benefits-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Bạn sẽ nhận được gì?</h2>
+        <p>Những lợi ích khi tham gia khóa học này</p>
+      </div>
+
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <ion-icon name="bulb"></ion-icon>
+          </div>
+          <h3>Kiến thức nền tảng</h3>
+          <p>Hiểu sâu các khái niệm cốt lõi và nguyên lý hoạt động</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <ion-icon name="code-slash"></ion-icon>
+          </div>
+          <h3>Thực hành {{course.totalQuestions}}+ bài tập</h3>
+          <p>Rèn luyện kỹ năng qua các bài tập đa dạng và thực tế</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <ion-icon name="shield-checkmark"></ion-icon>
+          </div>
+          <h3>Chứng chỉ hoàn thành</h3>
+          <p>Nhận chứng nhận sau khi hoàn thành khóa học</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <ion-icon name="trending-up"></ion-icon>
+          </div>
+          <h3>Nâng cao kỹ năng</h3>
+          <p>Phát triển năng lực và sẵn sàng cho thực tế</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  {{! Course Content Preview }}
+  <div class="content-section">
+    <div class="container">
+      <div class="content-grid">
+        <div class="content-left">
+          <h2>Nội dung khóa học</h2>
+          <p class="section-subtitle">Chương trình học được thiết kế bài bản, từ
+            cơ bản đến nâng cao</p>
+
+          <div class="curriculum-list">
+            <div class="curriculum-item">
+              <div class="item-number">01</div>
+              <div class="item-content">
+                <h4>Giới thiệu và chuẩn bị</h4>
+                <p>Tìm hiểu tổng quan về khóa học và môi trường làm việc</p>
+                <span class="item-meta">5 bài học</span>
+              </div>
+            </div>
+
+            <div class="curriculum-item">
+              <div class="item-number">02</div>
+              <div class="item-content">
+                <h4>Kiến thức nền tảng</h4>
+                <p>Các khái niệm cốt lõi và nguyên lý cơ bản</p>
+                <span class="item-meta">{{course.totalQuestions}} bài tập</span>
+              </div>
+            </div>
+
+            <div class="curriculum-item">
+              <div class="item-number">03</div>
+              <div class="item-content">
+                <h4>Thực hành nâng cao</h4>
+                <p>Áp dụng kiến thức vào các tình huống thực tế</p>
+                <span class="item-meta">Dự án thực tế</span>
+              </div>
+            </div>
+
+            <div class="curriculum-item">
+              <div class="item-number">04</div>
+              <div class="item-content">
+                <h4>Tổng kết và kiểm tra</h4>
+                <p>Đánh giá tổng thể và nhận chứng chỉ</p>
+                <span class="item-meta">Bài kiểm tra cuối kỳ</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="content-right">
+          <div class="sticky-card">
+            <div class="card-header">
+              <ion-icon name="rocket"></ion-icon>
+              <h3>Sẵn sàng bắt đầu?</h3>
+            </div>
+            <p>Tham gia ngay để học tập và phát triển kỹ năng của bạn</p>
+
+            <div class="price-tag">
+              <span class="price">Miễn phí</span>
+            </div>
+
+            <ul class="features-list">
+              <li><ion-icon name="checkmark-circle"></ion-icon>
+                Truy cập trọn đời</li>
+              <li><ion-icon name="checkmark-circle"></ion-icon>
+                Học mọi lúc mọi nơi</li>
+              <li><ion-icon name="checkmark-circle"></ion-icon>
+                Chứng chỉ hoàn thành</li>
+              <li><ion-icon name="checkmark-circle"></ion-icon> Hỗ trợ 24/7</li>
+            </ul>
+
+            <button class="btn-primary btn-start-course full-width" id-course="{{course._id}}">
+              <ion-icon name="play-circle"></ion-icon>
+              Bắt đầu ngay
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+{{! Styles }}
+<style>
+  @import
+  url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; } .course-detail-container
+  { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+  sans-serif; background: #f8f9fb; min-height: 100vh; } .container { max-width:
+  1200px; margin: 0 auto; padding: 0 2rem; } /* Breadcrumb */
+  .breadcrumb-wrapper { padding: 1.5rem 0; background: white; border-bottom: 1px
+  solid #e2e8f0; } .back-link { display: inline-flex; align-items: center; gap:
+  0.5rem; color: #64748b; text-decoration: none; font-weight: 500; transition:
+  all 0.3s ease; padding: 0.5rem 1rem; border-radius: 8px; } .back-link:hover {
+  color: #4f46e5; background: #f1f5f9; transform: translateX(-5px); } /* Hero
+  Section */ .hero-section { background: linear-gradient(135deg, #667eea 0%,
+  #764ba2 100%); padding: 4rem 0; position: relative; overflow: hidden; }
+  .hero-section::before { content: ''; position: absolute; width: 500px; height:
+  500px; background: radial-gradient(circle, rgba(255,255,255,0.1) 0%,
+  transparent 70%); top: -250px; right: -250px; border-radius: 50%; } .hero-grid
+  { display: grid; grid-template-columns: 45% 55%; gap: 4rem; align-items:
+  center; position: relative; z-index: 1; } /* Hero Image Container */
+  .hero-image-container { position: relative; } .floating-badge { position:
+  absolute; background: white; padding: 0.75rem 1.25rem; border-radius: 50px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.15); display: flex; align-items: center;
+  gap: 0.5rem; font-weight: 600; font-size: 0.9rem; animation: float 3s
+  ease-in-out infinite; z-index: 2; } .badge-1 { top: 10%; right: -10%; color:
+  #4f46e5; } .badge-2 { bottom: 15%; left: -10%; color: #f59e0b;
+  animation-delay: 1.5s; } @keyframes float { 0%, 100% { transform:
+  translateY(0px); } 50% { transform: translateY(-20px); } } .course-thumbnail {
+  position: relative; border-radius: 24px; overflow: hidden; box-shadow: 0 25px
+  60px rgba(0,0,0,0.3); transition: all 0.5s ease; } .course-thumbnail:hover {
+  transform: scale(1.05); } .course-thumbnail img { width: 100%; height: auto;
+  display: block; } .play-overlay { position: absolute; inset: 0; background:
+  linear-gradient(to top, rgba(0,0,0,0.8) 0%, transparent 50%); display: flex;
+  flex-direction: column; align-items: center; justify-content: center; opacity:
+  0; transition: all 0.3s ease; cursor: pointer; } .course-thumbnail:hover
+  .play-overlay { opacity: 1; } .play-button { width: 80px; height: 80px;
+  background: white; border-radius: 50%; display: flex; align-items: center;
+  justify-content: center; margin-bottom: 1rem; transition: all 0.3s ease; }
+  .play-button ion-icon { font-size: 3rem; color: #4f46e5; margin-left: 5px; }
+  .play-overlay:hover .play-button { transform: scale(1.1); } .play-overlay p {
+  color: white; font-weight: 600; font-size: 1.1rem; } /* Hero Content */
+  .hero-content { color: white; } .difficulty-tag { display: inline-flex;
+  align-items: center; gap: 0.5rem; padding: 0.5rem 1.25rem; border-radius:
+  50px; font-weight: 600; font-size: 0.9rem; margin-bottom: 1.5rem;
+  backdrop-filter: blur(10px); } .difficulty-easy { background: rgba(34, 197,
+  94, 0.2); border: 2px solid rgba(34, 197, 94, 0.4); color: #bbf7d0; }
+  .difficulty-medium { background: rgba(251, 146, 60, 0.2); border: 2px solid
+  rgba(251, 146, 60, 0.4); color: #fed7aa; } .difficulty-hard { background:
+  rgba(239, 68, 68, 0.2); border: 2px solid rgba(239, 68, 68, 0.4); color:
+  #fecaca; } .course-title { font-size: 3.5rem; font-weight: 900; line-height:
+  1.1; margin-bottom: 1.5rem; letter-spacing: -0.02em; } .course-description {
+  font-size: 1.25rem; line-height: 1.7; margin-bottom: 2.5rem; opacity: 0.95;
+  font-weight: 400; } .meta-stats { display: grid; grid-template-columns:
+  repeat(3, 1fr); gap: 1.5rem; margin-bottom: 2rem; padding: 2rem; background:
+  rgba(255, 255, 255, 0.1); backdrop-filter: blur(20px); border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2); } .stat { display: flex;
+  align-items: center; gap: 1rem; } .stat-icon { width: 48px; height: 48px;
+  background: rgba(255, 255, 255, 0.15); border-radius: 12px; display: flex;
+  align-items: center; justify-content: center; flex-shrink: 0; } .stat-icon
+  ion-icon { font-size: 1.75rem; } .stat-text { display: flex; flex-direction:
+  column; } .stat-text strong { font-size: 1.25rem; font-weight: 700; }
+  .stat-text span { font-size: 0.85rem; opacity: 0.85; } .tags-container {
+  display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 2.5rem; } .tag {
+  padding: 0.5rem 1rem; background: rgba(255, 255, 255, 0.15); backdrop-filter:
+  blur(10px); border-radius: 50px; font-size: 0.9rem; font-weight: 500;
+  transition: all 0.3s ease; border: 1px solid rgba(255, 255, 255, 0.2); }
+  .tag:hover { background: rgba(255, 255, 255, 0.25); transform:
+  translateY(-2px); } .action-buttons { display: flex; gap: 1rem; }
+  .btn-primary, .btn-secondary { padding: 1rem 2rem; border: none;
+  border-radius: 12px; font-size: 1.1rem; font-weight: 600; cursor: pointer;
+  display: flex; align-items: center; gap: 0.75rem; transition: all 0.3s ease;
+  font-family: inherit; } .btn-primary { background: white; color: #4f46e5;
+  flex: 1; } .btn-primary:hover { transform: translateY(-3px); box-shadow: 0
+  15px 40px rgba(0,0,0,0.3); } .btn-secondary { background: rgba(255, 255, 255,
+  0.15); color: white; backdrop-filter: blur(10px); border: 2px solid rgba(255,
+  255, 255, 0.3); padding: 1rem 1.25rem; } .btn-secondary:hover { background:
+  rgba(255, 255, 255, 0.25); transform: translateY(-3px); } /* Benefits Section
+  */ .benefits-section { padding: 6rem 0; background: white; } .section-header {
+  text-align: center; margin-bottom: 4rem; } .section-header h2 { font-size:
+  2.5rem; font-weight: 800; color: #1e293b; margin-bottom: 1rem; }
+  .section-header p { font-size: 1.2rem; color: #64748b; } .benefits-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem; } .benefit-card { padding: 2.5rem; background:
+  linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%); border-radius: 20px;
+  transition: all 0.4s ease; border: 1px solid #e2e8f0; } .benefit-card:hover {
+  transform: translateY(-10px); box-shadow: 0 20px 50px rgba(79, 70, 229, 0.1);
+  border-color: #4f46e5; } .benefit-icon { width: 64px; height: 64px;
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%); border-radius:
+  16px; display: flex; align-items: center; justify-content: center;
+  margin-bottom: 1.5rem; box-shadow: 0 8px 24px rgba(79, 70, 229, 0.3); }
+  .benefit-icon ion-icon { font-size: 2rem; color: white; } .benefit-card h3 {
+  font-size: 1.3rem; font-weight: 700; color: #1e293b; margin-bottom: 0.75rem; }
+  .benefit-card p { color: #64748b; line-height: 1.6; } /* Content Section */
+  .content-section { padding: 6rem 0; background: #f8f9fb; } .content-grid {
+  display: grid; grid-template-columns: 1.5fr 1fr; gap: 4rem; align-items:
+  start; } .content-left h2 { font-size: 2.5rem; font-weight: 800; color:
+  #1e293b; margin-bottom: 1rem; } .section-subtitle { font-size: 1.1rem; color:
+  #64748b; margin-bottom: 3rem; } .curriculum-list { display: flex;
+  flex-direction: column; gap: 1.5rem; } .curriculum-item { display: flex; gap:
+  1.5rem; padding: 2rem; background: white; border-radius: 16px; transition: all
+  0.3s ease; border: 2px solid transparent; } .curriculum-item:hover {
+  border-color: #4f46e5; box-shadow: 0 10px 30px rgba(79, 70, 229, 0.1);
+  transform: translateX(10px); } .item-number { width: 60px; height: 60px;
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%); border-radius:
+  12px; display: flex; align-items: center; justify-content: center; color:
+  white; font-size: 1.5rem; font-weight: 800; flex-shrink: 0; } .item-content h4
+  { font-size: 1.3rem; font-weight: 700; color: #1e293b; margin-bottom: 0.5rem;
+  } .item-content p { color: #64748b; margin-bottom: 0.75rem; line-height: 1.6;
+  } .item-meta { display: inline-block; padding: 0.25rem 0.75rem; background:
+  #f1f5f9; border-radius: 50px; font-size: 0.85rem; color: #4f46e5; font-weight:
+  600; } /* Sticky Card */ .sticky-card { position: sticky; top: 2rem;
+  background: white; padding: 2.5rem; border-radius: 24px; box-shadow: 0 20px
+  60px rgba(0,0,0,0.1); border: 2px solid #e2e8f0; } .card-header { display:
+  flex; align-items: center; gap: 1rem; margin-bottom: 1rem; } .card-header
+  ion-icon { font-size: 2rem; color: #4f46e5; } .card-header h3 { font-size:
+  1.5rem; font-weight: 700; color: #1e293b; } .sticky-card > p { color: #64748b;
+  margin-bottom: 2rem; line-height: 1.6; } .price-tag { background:
+  linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%); padding: 1.5rem;
+  border-radius: 12px; text-align: center; margin-bottom: 2rem; border: 2px
+  solid #22c55e; } .price { font-size: 2rem; font-weight: 800; color: #16a34a; }
+  .features-list { list-style: none; margin-bottom: 2rem; } .features-list li {
+  display: flex; align-items: center; gap: 0.75rem; padding: 0.75rem 0; color:
+  #475569; font-weight: 500; } .features-list ion-icon { color: #22c55e;
+  font-size: 1.5rem; } .full-width { width: 100%; justify-content: center; } /*
+  Responsive */ @media (max-width: 968px) { .hero-grid { grid-template-columns:
+  1fr; gap: 3rem; } .course-title { font-size: 2.5rem; } .meta-stats {
+  grid-template-columns: 1fr; } .content-grid { grid-template-columns: 1fr; }
+  .sticky-card { position: static; } } @media (max-width: 640px) { .course-title
+  { font-size: 2rem; } .action-buttons { flex-direction: column; }
+  .benefits-grid { grid-template-columns: 1fr; } }
+</style>
+
+{{! Load ionicons }}
+<script
+  type="module"
+  src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+></script>
+<script
+  nomodule
+  src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+></script>
+
+{{! Load Course Detail JavaScript }}
+<script src="/js/course-detail.js"></script>

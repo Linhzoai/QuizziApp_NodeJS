@@ -1,0 +1,158 @@
+// Primary Brand Colors - Gradient Purple/Blue
+$primary-start: #667eea;
+$primary-end: #764ba2;
+$primary-dark-start: #5568d3;
+$primary-dark-end: #6a3f91;
+
+// Secondary Brand Colors - Gradient Yellow/Blue
+$secondary-start: #ffd89b;
+$secondary-end: #19547b;
+
+// Success Colors - Green Gradient
+$success-start: #11998e;
+$success-end: #38ef7d;
+$success-dark-start: #0e8477;
+$success-dark-end: #2dd368;
+
+// Warning Colors - Pink Gradient
+$warning-start: #f093fb;
+$warning-end: #f5576c;
+$warning-dark-start: #dd7fe5;
+$warning-dark-end: #e04459;
+
+// Info Colors - Blue Gradient
+$info-start: #4facfe;
+$info-end: #00f2fe;
+$info-dark-start: #3a96e7;
+$info-dark-end: #00d9e7;
+
+// Danger Colors - Orange/Yellow Gradient
+$danger-start: #fa709a;
+$danger-end: #fee140;
+$danger-dark-start: #e85c86;
+$danger-dark-end: #efd52e;
+
+// Purple Colors - Teal/Pink Gradient
+$purple-start: #a8edea;
+$purple-end: #fed6e3;
+$purple-dark-start: #93dbd7;
+$purple-dark-end: #f0c3d0;
+
+// Stats Colors
+$stats-warning-start: #ffecd2;
+$stats-warning-end: #fcb69f;
+
+// Footer Colors - Dark Blue Gradient
+$footer-start: #1e3c72;
+$footer-end: #2a5298;
+
+// Neutral Colors - Gray Scale
+$white: #ffffff;
+$gray-50: #f7fafc;
+$gray-100: #f5f7fa;
+$gray-200: #edf2f7;
+$gray-300: #e2e8f0;
+$gray-400: #cbd5e0;
+$gray-500: #a0aec0;
+$gray-600: #718096;
+$gray-700: #4a5568;
+$gray-800: #2d3748;
+$gray-900: #1a202c;
+$black: #000000;
+
+// Background Gradients
+$bg-gradient-start: #f5f7fa;
+$bg-gradient-end: #c3cfe2;
+
+// Text Colors
+$text-primary: $gray-800;
+$text-secondary: $gray-600;
+$text-muted: $gray-500;
+$text-light: rgba(255, 255, 255, 0.7);
+$text-white: $white;
+
+// Border Colors
+$border-light: rgba(255, 255, 255, 0.1);
+$border-dark: rgba(0, 0, 0, 0.05);
+
+// Shadow Colors (RGBA)
+$shadow-sm: rgba(0, 0, 0, 0.08);
+$shadow-md: rgba(0, 0, 0, 0.15);
+$shadow-lg: rgba(0, 0, 0, 0.2);
+$shadow-primary: rgba(102, 126, 234, 0.3);
+$shadow-primary-lg: rgba(102, 126, 234, 0.5);
+
+// Overlay Colors
+$overlay-light: rgba(255, 255, 255, 0.05);
+$overlay-dark: rgba(0, 0, 0, 0.2);
+
+// ========================================
+// SPACING SYSTEM
+// ========================================
+$space-xs: 5px;
+$space-sm: 10px;
+$space-md: 15px;
+$space-lg: 20px;
+$space-xl: 30px;
+$space-2xl: 40px;
+$space-3xl: 50px;
+$space-4xl: 80px;
+
+// ========================================
+// BORDER RADIUS
+// ========================================
+$radius-sm: 8px;
+$radius-md: 10px;
+$radius-lg: 12px;
+$radius-xl: 15px;
+$radius-2xl: 20px;
+$radius-3xl: 25px;
+
+// ========================================
+// TYPOGRAPHY
+// ========================================
+$font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+$font-size-xs: 0.75rem;
+$font-size-sm: 0.875rem;
+$font-size-base: 0.95rem;
+$font-size-md: 1rem;
+$font-size-lg: 1.2rem;
+$font-size-xl: 1.5rem;
+$font-size-2xl: 1.8rem;
+$font-size-3xl: 2rem;
+$font-size-4xl: 2.5rem;
+
+$font-weight-light: 300;
+$font-weight-normal: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+$font-weight-extrabold: 800;
+$font-weight-black: 900;
+
+// ========================================
+// TRANSITIONS
+// ========================================
+$transition-fast: 0.2s ease;
+$transition-base: 0.3s ease;
+$transition-slow: 0.4s ease;
+$transition-cubic: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+// ========================================
+// Z-INDEX LAYERS
+// ========================================
+$z-dropdown: 100;
+$z-sticky: 1000;
+$z-modal: 2000;
+$z-tooltip: 3000;
+
+// ========================================
+// BREAKPOINTS
+// ========================================
+
+$breakpoint-xs: 576px;
+$breakpoint-sm: 768px;
+$breakpoint-md: 992px;
+$breakpoint-lg: 1200px;
+$breakpoint-xl: 1400px;

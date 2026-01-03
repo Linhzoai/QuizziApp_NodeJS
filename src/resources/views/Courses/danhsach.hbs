@@ -1,0 +1,170 @@
+{{! Page Header }}
+<div class="page-header">
+  <div class="container">
+    <div class="page-header-content">
+      <h1 class="page-title">
+        <ion-icon name="library-outline"></ion-icon>
+        Danh sách khóa học
+      </h1>
+      <p class="page-subtitle">Khám phá và chọn khóa học phù hợp với bạn</p>
+    </div>
+  </div>
+</div>
+
+{{! Courses Grid Section }}
+<div class="courses-section">
+  <div class="container">
+    {{! Filter Bar }}
+    <div class="filter-bar">
+      <div class="filter-item">
+        <button class="filter-btn active" data-filter="all">
+          <ion-icon name="apps-outline"></ion-icon>
+          Tất cả
+        </button>
+        <button class="filter-btn" data-filter="easy">
+          <ion-icon name="happy-outline"></ion-icon>
+          Dễ
+        </button>
+        <button class="filter-btn" data-filter="medium">
+          <ion-icon name="rocket-outline"></ion-icon>
+          Trung bình
+        </button>
+        <button class="filter-btn" data-filter="hard">
+          <ion-icon name="flame-outline"></ion-icon>
+          Khó
+        </button>
+      </div>
+      <div class="view-toggle">
+        <div class="limit-selector">
+          <ion-icon name="options-outline"></ion-icon>
+          <select name="limit" class="custom-select" id="limitSelect">
+            <option value="6" selected>6 items</option>
+            <option value="12">12 items</option>
+            <option value="18">18 items</option>
+            <option value="all">Tất cả</option>
+          </select>
+        </div>
+        <button class="view-btn active" data-view="grid">
+          <ion-icon name="grid-outline"></ion-icon>
+        </button>
+        <button class="view-btn" data-view="list">
+          <ion-icon name="list-outline"></ion-icon>
+        </button>
+      </div>
+    </div>
+
+    {{! Courses Grid }}
+    <div class="courses-grid">
+      {{#each listCourse}}
+        <div class="course-card" data-difficulty="{{this.difficulty}}">
+          {{! Course Image }}
+          <div class="course-image-wrapper">
+            <img
+              src="{{this.thumb}}"
+              alt="{{this.name}}"
+              class="course-image"
+            />
+            <div class="course-overlay">
+              <a href="/courses/{{this.slug}}" class="overlay-btn">
+                <ion-icon name="eye-outline"></ion-icon>
+                Xem chi tiết
+              </a>
+            </div>
+            {{! Difficulty Badge }}
+            <div class="difficulty-badge difficulty-{{this.difficulty}}">
+              {{#if (eq this.difficulty "easy")}}
+                <ion-icon name="happy-outline"></ion-icon>
+                Dễ
+              {{else if (eq this.difficulty "medium")}}
+                <ion-icon name="rocket-outline"></ion-icon>
+                Trung bình
+              {{else}}
+                <ion-icon name="flame-outline"></ion-icon>
+                Khó
+              {{/if}}
+            </div>
+          </div>
+
+          {{! Course Info }}
+          <div class="course-body">
+            <h3 class="course-name">{{this.name}}</h3>
+            <p class="course-desc">{{this.desc}}</p>
+
+            {{! Course Meta }}
+            <div class="course-meta">
+              <span class="meta-item">
+                <ion-icon name="help-circle-outline"></ion-icon>
+                {{this.totalQuestions}}
+                câu hỏi
+              </span>
+              <span class="meta-item">
+                <ion-icon name="time-outline"></ion-icon>
+                {{#if (eq this.difficulty "easy")}}20 phút
+                {{else if (eq this.difficulty "medium")}}35 phút
+                {{else}}50 phút{{/if}}
+              </span>
+            </div>
+
+            {{! Tags }}
+            {{#if this.tags}}
+              <div class="course-tags">
+                {{#each this.tags}}
+                  <span class="tag">{{this}}</span>
+                {{/each}}
+              </div>
+            {{/if}}
+          </div>
+
+          {{! Course Footer }}
+          <div class="course-footer">
+            <a href="/courses/{{this.slug}}" class="btn-course-detail">
+              Bắt đầu học
+              <ion-icon name="arrow-forward-outline"></ion-icon>
+            </a>
+          </div>
+        </div>
+
+      {{else}}
+        <div class="empty-state">
+          <ion-icon name="folder-open-outline"></ion-icon>
+          <h3>Chưa có khóa học nào</h3>
+          <p>Hãy quay lại sau để khám phá các khóa học mới!</p>
+        </div>
+      {{/each}}
+    </div>
+    {{#if listCourse}}
+      <div class="pagination-wrapper">
+        <div class="pagination-container">
+          <button class="pagination-btn pagination-prev" data-action="prev">
+            <ion-icon name="chevron-back-outline"></ion-icon>
+            <span>Trước</span>
+          </button>
+
+          <div class="pagination-numbers">
+            {{#each (countPage total limit)}}
+              <button
+                class="pagination-number"
+                data-page="{{this}}"
+              >{{this}}</button>
+            {{/each}}
+          </div>
+
+          <button class="pagination-btn pagination-next" data-action="next">
+            <span>Sau</span>
+            <ion-icon name="chevron-forward-outline"></ion-icon>
+          </button>
+        </div>
+
+        <div class="pagination-info">
+          <ion-icon name="document-text-outline"></ion-icon>
+          <span>Hiển thị
+            <strong>{{listCourse.length}}</strong>
+            khóa học</span>
+        </div>
+      </div>
+    {{/if}} 
+  </div>
+</div>
+
+{{! Load Courses JavaScript }}
+<script src="/js/courses.js"></script>

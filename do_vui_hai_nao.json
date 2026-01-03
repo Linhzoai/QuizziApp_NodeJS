@@ -1,0 +1,102 @@
+[
+  {
+    "question": "Cái gì càng lấy đi thì càng lớn?",
+    "options": ["Cái túi", "Cái hố", "Cái bóng", "Cái thùng"],
+    "answer": "Cái hố"
+  },
+  {
+    "question": "Cái gì có cổ nhưng không có đầu?",
+    "options": ["Áo", "Chai nước", "Con rắn", "Cái lọ"],
+    "answer": "Áo"
+  },
+  {
+    "question": "Cái gì có thể đi khắp thế giới nhưng vẫn đứng yên một chỗ?",
+    "options": ["Con người", "Con chim", "Tem thư", "Máy bay"],
+    "answer": "Tem thư"
+  },
+  {
+    "question": "Cái gì luôn ở phía trước bạn nhưng bạn không bao giờ nhìn thấy?",
+    "options": ["Gương", "Tương lai", "Bóng tối", "Không khí"],
+    "answer": "Tương lai"
+  },
+  {
+    "question": "Cái gì càng khô càng ướt?",
+    "options": ["Khăn tắm", "Áo mưa", "Biển", "Mưa"],
+    "answer": "Khăn tắm"
+  },
+  {
+    "question": "Con gì đầu dê mình ốc?",
+    "options": ["Con dê", "Con ốc", "Con dốc", "Con sên"],
+    "answer": "Con dốc"
+  },
+  {
+    "question": "Cái gì có răng nhưng không ăn được?",
+    "options": ["Lược", "Cưa", "Kéo", "Cả A và B"],
+    "answer": "Cả A và B"
+  },
+  {
+    "question": "Cái gì càng chạy càng không bao giờ tới đích?",
+    "options": ["Con người", "Dòng sông", "Thời gian", "Cái bóng"],
+    "answer": "Dòng sông"
+  },
+  {
+    "question": "Cái gì bạn có thể giữ mà không bao giờ chạm vào?",
+    "options": ["Tiền", "Hơi thở", "Lời hứa", "Không khí"],
+    "answer": "Lời hứa"
+  },
+  {
+    "question": "Cái gì có mắt nhưng không nhìn thấy?",
+    "options": ["Cây kim", "Con người", "Con cá", "Cái bão"],
+    "answer": "Cây kim"
+  },
+  {
+    "question": "Cái gì nói được nhưng không có miệng?",
+    "options": ["Điện thoại", "Tiếng vang", "Con người", "Radio"],
+    "answer": "Tiếng vang"
+  },
+  {
+    "question": "Cái gì có thể phá vỡ nhưng không bao giờ chạm vào?",
+    "options": ["Kính", "Lời hứa", "Đá", "Gió"],
+    "answer": "Lời hứa"
+  },
+  {
+    "question": "Con gì càng to càng nhỏ?",
+    "options": ["Con voi", "Con kiến", "Con cua", "Con số"],
+    "answer": "Con số"
+  },
+  {
+    "question": "Cái gì có thể bay nhưng không có cánh?",
+    "options": ["Thời gian", "Chim", "Máy bay", "Khói"],
+    "answer": "Thời gian"
+  },
+  {
+    "question": "Cái gì có chân nhưng không đi?",
+    "options": ["Cái bàn", "Con người", "Con mèo", "Cái ghế"],
+    "answer": "Cái bàn"
+  },
+  {
+    "question": "Cái gì bạn càng chia sẻ thì càng nhiều?",
+    "options": ["Tiền", "Bí mật", "Kiến thức", "Thức ăn"],
+    "answer": "Kiến thức"
+  },
+  {
+    "question": "Cái gì không sống nhưng có thể chết?",
+    "options": ["Con người", "Pin", "Cây cối", "Con vật"],
+    "answer": "Pin"
+  },
+  {
+    "question": "Cái gì luôn đến nhưng không bao giờ tới?",
+    "options": ["Ngày mai", "Hôm nay", "Thời gian", "Quá khứ"],
+    "answer": "Ngày mai"
+  },
+  {
+    "question": "Cái gì có thể đầy nhưng không bao giờ tràn?",
+    "options": ["Ly nước", "Cái thùng", "Bộ nhớ", "Lịch"],
+    "answer": "Lịch"
+  },
+  {
+    "question": "Cái gì có chìa nhưng không mở được khóa?",
+    "options": ["Chìa khóa", "Đàn piano", "Cái cửa", "Ổ khóa"],
+    "answer": "Đàn piano"
+  }
+]

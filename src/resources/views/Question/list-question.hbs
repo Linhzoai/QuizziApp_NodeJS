@@ -1,0 +1,60 @@
+<div class="list-question-container">
+  <div class="question-list-header">
+    <h1>📚 Danh Sách Câu Hỏi</h1>
+  </div>
+
+  {{#if questions}}
+    {{#if questions.length}}
+      <div class="table-wrapper">
+        <table class="question-table">
+          <thead>
+            <tr>
+              <th>STT</th>
+              <th>Câu hỏi</th>
+              <th>Đáp án</th>
+              <th>Thao tác</th>
+            </tr>
+          </thead>
+          <tbody>
+            {{#each questions}}
+              <tr>
+                <td class="text-center">{{sum @index 1}}</td>
+                <td>{{question}}</td>
+                <td>{{answer}}</td>
+                <td class="text-center">
+                  <a href="/question/{{_id}}/update" class="btn-edit">Sửa</a>
+                  <button class="btn-delete" data-id="{{_id}}" data-courseid="{{toString id_course}}">Xóa</button>
+                </td>
+              </tr>
+            {{/each}}
+          </tbody>
+        </table>
+      </div>
+    {{else}}
+      <div class="empty-message">
+        <p>📝 Chưa có câu hỏi nào. Hãy thêm câu hỏi đầu tiên!</p>
+      </div>
+    {{/if}}
+  {{else}}
+    <div class="error-message">
+      <p>⚠️ Không thể tải dữ liệu. Vui lòng thử lại sau.</p>
+    </div>
+  {{/if}}
+</div>
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const btnDelete = document.querySelectorAll('.btn-delete');
+    btnDelete.forEach(btn=>{
+      btn.addEventListener('click', function(e) {
+        if(!confirm('Bạn có chắc chắn muốn xóa câu hỏi này?')) return;
+        const id = this.dataset.id;
+        const idCourse = this.dataset.courseid;
+        const submitBtn = document.createElement('form');
+        submitBtn.method = 'POST';
+        submitBtn.action = '/question/' + idCourse + '/delete/' + id + '?_method=DELETE';
+        this.parentElement.appendChild(submitBtn);
+        submitBtn.submit();
+      });
+    })
+  });
+</script>

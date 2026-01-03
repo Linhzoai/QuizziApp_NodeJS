@@ -1,0 +1,142 @@
+[
+  {
+    "question": "Việt Nam nằm ở khu vực nào của châu Á?",
+    "options": ["Đông Á", "Tây Á", "Nam Á", "Đông Nam Á"],
+    "answer": "Đông Nam Á"
+  },
+  {
+    "question": "Việt Nam giáp với bao nhiêu quốc gia trên đất liền?",
+    "options": ["2", "3", "4", "5"],
+    "answer": "3"
+  },
+  {
+    "question": "Ba quốc gia giáp biên giới đất liền với Việt Nam là những nước nào?",
+    "options": [
+      "Lào, Campuchia, Trung Quốc",
+      "Thái Lan, Lào, Trung Quốc",
+      "Lào, Myanmar, Trung Quốc",
+      "Campuchia, Thái Lan, Trung Quốc"
+    ],
+    "answer": "Lào, Campuchia, Trung Quốc"
+  },
+  {
+    "question": "Biển Đông nằm ở phía nào của lãnh thổ Việt Nam?",
+    "options": ["Phía Bắc", "Phía Nam", "Phía Đông", "Phía Tây"],
+    "answer": "Phía Đông"
+  },
+  {
+    "question": "Dãy núi nào cao và đồ sộ nhất Việt Nam?",
+    "options": [
+      "Dãy Hoàng Liên Sơn",
+      "Dãy Trường Sơn",
+      "Dãy Tam Đảo",
+      "Dãy Bạch Mã"
+    ],
+    "answer": "Dãy Hoàng Liên Sơn"
+  },
+  {
+    "question": "Đỉnh núi cao nhất Việt Nam là gì?",
+    "options": ["Ngọc Linh", "Phanxipăng", "Langbiang", "Tây Côn Lĩnh"],
+    "answer": "Phanxipăng"
+  },
+  {
+    "question": "Đồng bằng lớn nhất Việt Nam là đồng bằng nào?",
+    "options": [
+      "Đồng bằng sông Hồng",
+      "Đồng bằng ven biển miền Trung",
+      "Đồng bằng sông Cửu Long",
+      "Đồng bằng Nam Trung Bộ"
+    ],
+    "answer": "Đồng bằng sông Cửu Long"
+  },
+  {
+    "question": "Con sông dài nhất Việt Nam là sông nào?",
+    "options": ["Sông Hồng", "Sông Đồng Nai", "Sông Mekong", "Sông Đà"],
+    "answer": "Sông Mekong"
+  },
+  {
+    "question": "Khí hậu chủ yếu của Việt Nam là kiểu khí hậu nào?",
+    "options": [
+      "Ôn đới hải dương",
+      "Nhiệt đới gió mùa",
+      "Cận nhiệt đới",
+      "Khí hậu lục địa"
+    ],
+    "answer": "Nhiệt đới gió mùa"
+  },
+  {
+    "question": "Việt Nam có bao nhiêu mùa khí hậu rõ rệt ở miền Bắc?",
+    "options": ["2 mùa", "3 mùa", "4 mùa", "5 mùa"],
+    "answer": "4 mùa"
+  },
+  {
+    "question": "Thành phố nào là trung tâm kinh tế lớn nhất cả nước hiện nay?",
+    "options": ["Hà Nội", "Đà Nẵng", "Cần Thơ", "TP. Hồ Chí Minh"],
+    "answer": "TP. Hồ Chí Minh"
+  },
+  {
+    "question": "Thủ đô của Việt Nam là thành phố nào?",
+    "options": ["Huế", "Hà Nội", "Hải Phòng", "TP. Hồ Chí Minh"],
+    "answer": "Hà Nội"
+  },
+  {
+    "question": "Việt Nam có bao nhiêu tỉnh và thành phố trực thuộc trung ương (tính đến nay)?",
+    "options": ["58", "61", "63", "65"],
+    "answer": "63"
+  },
+  {
+    "question": "Quần đảo Hoàng Sa thuộc chủ quyền của quốc gia nào?",
+    "options": ["Trung Quốc", "Philippines", "Việt Nam", "Malaysia"],
+    "answer": "Việt Nam"
+  },
+  {
+    "question": "Quần đảo Trường Sa nằm ở vùng biển nào?",
+    "options": ["Vịnh Bắc Bộ", "Biển Đông", "Biển Andaman", "Biển Nhật Bản"],
+    "answer": "Biển Đông"
+  },
+  {
+    "question": "Tỉnh nào có diện tích lớn nhất Việt Nam?",
+    "options": ["Thanh Hóa", "Nghệ An", "Gia Lai", "Đắk Lắk"],
+    "answer": "Nghệ An"
+  },
+  {
+    "question": "Vùng nào sau đây có mật độ dân số cao nhất Việt Nam?",
+    "options": [
+      "Tây Nguyên",
+      "Trung du và miền núi Bắc Bộ",
+      "Đồng bằng sông Hồng",
+      "Đồng bằng sông Cửu Long"
+    ],
+    "answer": "Đồng bằng sông Hồng"
+  },
+  {
+    "question": "Cao nguyên nào nổi tiếng với đất đỏ bazan?",
+    "options": [
+      "Cao nguyên Mộc Châu",
+      "Cao nguyên Kon Tum",
+      "Cao nguyên Đắk Lắk",
+      "Cao nguyên Đồng Văn"
+    ],
+    "answer": "Cao nguyên Đắk Lắk"
+  },
+  {
+    "question": "Vịnh nào được UNESCO công nhận là Di sản thiên nhiên thế giới?",
+    "options": [
+      "Vịnh Vân Phong",
+      "Vịnh Cam Ranh",
+      "Vịnh Hạ Long",
+      "Vịnh Xuân Đài"
+    ],
+    "answer": "Vịnh Hạ Long"
+  },
+  {
+    "question": "Hệ thống sông ngòi Việt Nam có đặc điểm chủ yếu nào?",
+    "options": [
+      "Ít sông, nước quanh năm ổn định",
+      "Nhiều sông, nước theo mùa",
+      "Chỉ có sông lớn",
+      "Chủ yếu là sông ngầm"
+    ],
+    "answer": "Nhiều sông, nước theo mùa"
+  }
+]

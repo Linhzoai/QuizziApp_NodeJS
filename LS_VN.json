@@ -1,0 +1,122 @@
+[
+  {
+    "question": "Nhà nước đầu tiên trong lịch sử Việt Nam là gì?",
+    "options": ["Âu Lạc", "Văn Lang", "Đại Việt", "Đại Cồ Việt"],
+    "answer": "Văn Lang"
+  },
+  {
+    "question": "Người đứng đầu nhà nước Văn Lang được gọi là gì?",
+    "options": ["Hoàng đế", "Vua Hùng", "Thiên tử", "Quốc vương"],
+    "answer": "Vua Hùng"
+  },
+  {
+    "question": "Nhà nước Âu Lạc gắn liền với vị vua nào?",
+    "options": ["Lý Nam Đế", "Triệu Đà", "An Dương Vương", "Ngô Quyền"],
+    "answer": "An Dương Vương"
+  },
+  {
+    "question": "Thành Cổ Loa được xây dựng dưới thời vua nào?",
+    "options": ["Hùng Vương", "An Dương Vương", "Ngô Quyền", "Đinh Tiên Hoàng"],
+    "answer": "An Dương Vương"
+  },
+  {
+    "question": "Chiến thắng Bạch Đằng năm 938 do ai lãnh đạo?",
+    "options": ["Đinh Bộ Lĩnh", "Ngô Quyền", "Lê Hoàn", "Trần Hưng Đạo"],
+    "answer": "Ngô Quyền"
+  },
+  {
+    "question": "Chiến thắng Bạch Đằng năm 938 có ý nghĩa gì?",
+    "options": [
+      "Mở đầu thời kỳ Bắc thuộc",
+      "Chấm dứt thời kỳ Bắc thuộc",
+      "Khởi nghĩa nông dân",
+      "Thành lập nhà Trần"
+    ],
+    "answer": "Chấm dứt thời kỳ Bắc thuộc"
+  },
+  {
+    "question": "Nhà Đinh được thành lập vào năm nào?",
+    "options": ["938", "968", "1009", "1010"],
+    "answer": "968"
+  },
+  {
+    "question": "Kinh đô Hoa Lư thuộc triều đại nào?",
+    "options": ["Nhà Lý", "Nhà Trần", "Nhà Đinh", "Nhà Hồ"],
+    "answer": "Nhà Đinh"
+  },
+  {
+    "question": "Vị vua nào dời đô từ Hoa Lư ra Thăng Long?",
+    "options": [
+      "Đinh Tiên Hoàng",
+      "Lý Thái Tổ",
+      "Lê Thánh Tông",
+      "Trần Thái Tông"
+    ],
+    "answer": "Lý Thái Tổ"
+  },
+  {
+    "question": "Nhà Lý được thành lập vào năm nào?",
+    "options": ["939", "968", "1009", "1225"],
+    "answer": "1009"
+  },
+  {
+    "question": "Triều đại nào gắn liền với 3 lần kháng chiến chống quân Mông – Nguyên?",
+    "options": ["Nhà Lý", "Nhà Trần", "Nhà Lê", "Nhà Hồ"],
+    "answer": "Nhà Trần"
+  },
+  {
+    "question": "Danh tướng nổi tiếng của nhà Trần là ai?",
+    "options": ["Ngô Quyền", "Lý Thường Kiệt", "Trần Hưng Đạo", "Lê Lợi"],
+    "answer": "Trần Hưng Đạo"
+  },
+  {
+    "question": "Cuộc khởi nghĩa Lam Sơn do ai lãnh đạo?",
+    "options": ["Nguyễn Huệ", "Lê Lợi", "Trần Quốc Tuấn", "Phan Bội Châu"],
+    "answer": "Lê Lợi"
+  },
+  {
+    "question": "Nhà Lê sơ được thành lập vào năm nào?",
+    "options": ["1400", "1428", "1471", "1527"],
+    "answer": "1428"
+  },
+  {
+    "question": "Vị vua nào nổi tiếng với bộ luật Hồng Đức?",
+    "options": [
+      "Lê Thái Tổ",
+      "Lê Thánh Tông",
+      "Lê Nhân Tông",
+      "Lê Chiêu Thống"
+    ],
+    "answer": "Lê Thánh Tông"
+  },
+  {
+    "question": "Phong trào Tây Sơn bùng nổ vào cuối thế kỷ nào?",
+    "options": ["Thế kỷ XV", "Thế kỷ XVI", "Thế kỷ XVIII", "Thế kỷ XIX"],
+    "answer": "Thế kỷ XVIII"
+  },
+  {
+    "question": "Người đánh tan quân Thanh trong trận Ngọc Hồi – Đống Đa là ai?",
+    "options": ["Nguyễn Ánh", "Nguyễn Huệ", "Lê Lợi", "Trần Hưng Đạo"],
+    "answer": "Nguyễn Huệ"
+  },
+  {
+    "question": "Triều đại phong kiến cuối cùng của Việt Nam là triều đại nào?",
+    "options": ["Nhà Lê", "Nhà Tây Sơn", "Nhà Nguyễn", "Nhà Trần"],
+    "answer": "Nhà Nguyễn"
+  },
+  {
+    "question": "Nước Việt Nam Dân chủ Cộng hòa được thành lập vào năm nào?",
+    "options": ["1930", "1941", "1945", "1954"],
+    "answer": "1945"
+  },
+  {
+    "question": "Chiến thắng Điện Biên Phủ năm 1954 có ý nghĩa gì?",
+    "options": [
+      "Chấm dứt ách đô hộ của nhà Thanh",
+      "Kết thúc chiến tranh với Mỹ",
+      "Kết thúc chiến tranh xâm lược của Pháp",
+      "Thống nhất đất nước"
+    ],
+    "answer": "Kết thúc chiến tranh xâm lược của Pháp"
+  }
+]

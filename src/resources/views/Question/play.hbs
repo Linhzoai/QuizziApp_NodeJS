@@ -1,0 +1,43 @@
+<div class="container">
+  <div class="container_start">
+    <button class="button_start">Bắt đầu</button>
+  </div>
+  <div class="container_body">
+    <div class="container_title">
+      <h1>Hãy cố gắng trả lời đúng nhiều nhất có thể nhé!</h1>
+      <p>Đây là 1 bài kiểm tra ngắn gồm
+        {{data.length}}
+        câu hỏi, mỗi câu hỏi có 4 đáp án, chỉ chọn 1 đáp án đúng nhé!</p>
+      <p>Điểm của bạn: <span class="score">0</span>/{{data.length}}</p>
+    </div>
+    <div class="box_question">
+      <div class="container_question">
+        <h2 class="question">Nguyễn Huệ sinh năm bao nhiêu ?</h2>
+        <div class="timer">
+          <div class="timer_progress"></div>
+        </div>
+      </div>
+      <div class="container_answer">
+        <button class="answer">1999</button>
+        <button class="answer">2000</button>
+        <button class="answer">2001</button>
+        <button class="answer">2002</button>
+      </div>
+    </div>
+  </div>
+  <div class="container_end">
+    <div class="container_score">
+      <h1>Điểm của bạn: <span class="score">0</span>/{{data.length}}</h1>
+      <button class="btn_again btn btn-success">Chơi lại</button>
+      <button class="btn_comeback btn btn-primary">Quay lại danh sách</button>
+    </div>
+  </div>
+</div>
+
+<!-- Quiz Data for JavaScript -->
+<script id="quiz-data" type="application/json">
+  {{{json data}}}
+</script>
+
+<!-- External JavaScript -->
+<script src="/js/play.js"></script>

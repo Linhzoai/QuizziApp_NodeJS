@@ -1,0 +1,12 @@
+@mixin flex_box_customer($x: center,$y: center,$gap: 10px){
+    display: flex;
+    justify-content: $x;
+    align-items: $y;
+    gap: $gap;
+}
+@mixin grid_box_customer($x: 1fr,$y: 1fr,$gap: 10px){
+    display: grid;
+    grid-template-columns: repeat($x,1fr);
+    grid-template-rows: repeat($y,1fr);
+    gap: $gap;
+}
